@@ -1,0 +1,73 @@
+{
+  "company": "Palantir Technologies Inc.",
+  "ticker": "PLTR",
+  "quarter": "Q3 2025",
+  "earnings_date": "TBD",
+  "predictions": {
+    "revenue": {
+      "consensus_estimate": "$850M - $900M",
+      "yoy_growth": "28-35%",
+      "segments": {
+        "government": {
+          "estimate": "$450M - $480M",
+          "growth_rate": "25-30%"
+        },
+        "commercial": {
+          "estimate": "$400M - $420M", 
+          "growth_rate": "32-40%"
+        }
+      }
+    },
+    "earnings_per_share": {
+      "gaap_eps": "$0.08 - $0.10",
+      "non_gaap_eps": "$0.12 - $0.14"
+    },
+    "operating_margin": {
+      "gaap": "18-20%",
+      "non_gaap": "35-38%"
+    },
+    "customer_metrics": {
+      "total_customers": "650-700",
+      "us_commercial_customers": "350-380",
+      "customer_growth_qoq": "8-12%"
+    },
+    "aip_platform": {
+      "bootcamps_completed": "150-200",
+      "aip_customers": "400-450",
+      "aip_deal_velocity": "Accelerating"
+    },
+    "guidance": {
+      "q4_2025_revenue": "$900M - $950M",
+      "fy_2025_revenue": "$3.2B - $3.3B",
+      "fy_2025_operating_margin": "36-38%"
+    },
+    "key_growth_drivers": [
+      "Continued AIP adoption and expansion",
+      "Government contract renewals and expansions",
+      "International market penetration",
+      "Strategic partnerships with cloud providers",
+      "Defense and intelligence sector growth"
+    ],
+    "potential_risks": [
+      "Macroeconomic headwinds",
+      "Competition in AI/ML space",
+      "Customer concentration risk",
+      "Regulatory challenges in international markets"
+    ],
+    "analyst_sentiment": {
+      "bullish_factors": [
+        "Strong AIP product-market fit",
+        "Improving unit economics",
+        "Expanding TAM with AI offerings",
+        "Government sector stability"
+      ],
+      "bearish_factors": [
+        "High valuation multiples",
+        "Execution risk at scale",
+        "Competition from hyperscalers"
+      ]
+    }
+  },
+  "prediction_confidence": "Medium-High",
+  "last_updated": "2025-11-03"
+}
